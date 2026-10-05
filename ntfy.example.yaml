@@ -1,0 +1,39 @@
+# pyobs-ntfy: example settings file.
+#
+# Copy to ntfy.yaml (ignored by git: it holds your topic and the bus
+# password), fill in, and run from this folder:
+#
+#     pyobs ntfy.yaml
+#
+# The module needs its own account on the bus.
+
+class: pyobs_ntfy.Ntfy
+
+# The ntfy topic the phone is subscribed to. On a public server the name is
+# the only lock: whoever knows it can read the messages. Make it long and
+# random, and keep it out of chat, mail and git.
+topic: change-me-to-something-long-and-random
+
+# The ntfy server. The public one, or your own.
+server: https://ntfy.sh
+
+# The least serious level that is sent: DEBUG, INFO, WARNING, ERROR, CRITICAL.
+log_level: ERROR
+
+# Send only what these modules log (their names on the bus). Leave the list
+# out to hear every module.
+senders:
+  - meridianflip
+
+# One line when the module starts, so silence can be told apart from a
+# module that is not running.
+announce: true
+
+# An access token, only for a server that asks for one.
+# token: tk_...
+
+comm:
+  class: pyobs.comm.xmpp.XmppComm
+  jid: ntfy@example.org
+  server: bus.example.org:5222
+  password: change-me

@@ -1,0 +1,6 @@
+# the real settings file: holds the ntfy topic (a secret) and the bus password
+ntfy.yaml
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
