@@ -2,6 +2,8 @@
 
 A [pyobs](https://github.com/pyobs/pyobs-core) module that sends log messages from the bus to your phone through [ntfy](https://ntfy.sh).
 
+Runs on stock pyobs. Nothing else is needed.
+
 iPhone and Android. No account: the phone subscribes to a topic name and that is all.
 
 ## What it does
