@@ -167,7 +167,7 @@ Needs pyobs-core 2.8 or newer. No other dependency: the HTTP library it uses alr
 ## Tests
 
 ```bash
-pytest
+python -m pytest
 ```
 
 26 tests, on a stand-in bus and a stand-in ntfy server on your own machine. Nothing leaves the computer and no phone rings.
